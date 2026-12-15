@@ -210,7 +210,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.5
-        version: 2.1.5(hono@4.13.14)
+        version: 2.1.5(hono@5.0.2)
       '@napi-rs/canvas':
         specifier: ^1.0.13
         version: 1.0.13
@@ -221,8 +221,8 @@ importers:
         specifier: 0.19.0-canary-20261023-1357114
         version: 0.19.0-canary-20261023-1357114(@types/react@19.3.0)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
       hono:
-        specifier: ^4.13.14
-        version: 4.13.14
+        specifier: ^5.0.2
+        version: 5.0.2
       plist:
         specifier: ^5.0.0
         version: 5.0.0
@@ -1803,6 +1803,10 @@ packages:
     resolution: {integrity: sha512-yhRLQ21U6qa9Hsu2N7Qcbh8tE+WKEcoErjIo56LeSGiGXGp9sA7UpE86Ui9uexb61KakiGwuHMn2QdV7w6i6kQ==}
     engines: {node: '>=16.9.0'}
 
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
+    engines: {node: '>=22.12.0'}
+
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
 
@@ -3369,6 +3373,10 @@ snapshots:
     dependencies:
       hono: 4.13.14
 
+  '@hono/node-server@2.1.5(hono@5.0.2)':
+    dependencies:
+      hono: 5.0.2
+
   '@humanfs/core@0.19.2':
     dependencies:
       '@humanfs/types': 0.15.0
@@ -4558,6 +4566,8 @@ snapshots:
       hermes-estree: 0.25.1
 
   hono@4.13.14: {}
+
+  hono@5.0.2: {}
 
   hookified@1.15.1: {}
 
