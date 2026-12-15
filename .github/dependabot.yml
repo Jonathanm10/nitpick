@@ -20,3 +20,16 @@ updates:
       actions:
         patterns: ["*"]
         update-types: [minor, patch]
+  # The root pnpm workspace includes core, server, and web.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "08:00"
+      timezone: Europe/Zurich
+    open-pull-requests-limit: 3
+    groups:
+      pnpm-workspace:
+        patterns: ["*"]
+        update-types: [minor, patch]
